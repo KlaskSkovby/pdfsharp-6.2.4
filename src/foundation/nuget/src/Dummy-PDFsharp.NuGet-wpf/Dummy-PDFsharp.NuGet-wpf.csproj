@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0-windows;net462</TargetFrameworks>
+    <TargetFrameworks>net10.0-windows</TargetFrameworks>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
     <!--<NoBuild>true</NoBuild>
     <IncludeBuildOutput>false</IncludeBuildOutput>-->
@@ -16,6 +16,10 @@
     <Id>Dummy-PDFsharp-WPF</Id>
     <Description Condition=" '$(Configuration)'=='Debug' ">$(DebugBuildMessage)%0D$(Description)</Description>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" />
+  </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\..\..\src\PDFsharp\src\PdfSharp-wpf\PdfSharp-wpf.csproj" />

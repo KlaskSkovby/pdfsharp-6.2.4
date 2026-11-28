@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0-windows;net462</TargetFrameworks>
+    <TargetFrameworks>net10.0-windows</TargetFrameworks>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
     <UseWindowsForms>true</UseWindowsForms>
     <DefineConstants>GDI</DefineConstants>
@@ -35,6 +35,10 @@
     <Compile Include="..\PdfSharp.TestHelper\PdfFileHelper.cs" Link="PdfFileHelper.cs" />
     <Compile Include="..\PdfSharp.TestHelper\SecurityTestHelper.cs" Link="SecurityTestHelper.cs" />
     <Compile Include="..\PdfSharp.TestHelper\TestHelperExtensions.cs" Link="TestHelperExtensions.cs" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" />
   </ItemGroup>
 
   <ItemGroup>

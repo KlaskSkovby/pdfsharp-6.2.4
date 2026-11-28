@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-      <TargetFrameworks>net8.0-windows;net9.0-windows;net10.0-windows;net462</TargetFrameworks>
+      <TargetFrameworks>net10.0-windows</TargetFrameworks>
       <EnableWindowsTargeting>true</EnableWindowsTargeting>
       <RootNamespace>MigraDoc</RootNamespace>
       <UseWPF>true</UseWPF>
@@ -104,6 +104,10 @@
     <Compile Include="..\MigraDoc.Rendering\Rendering\TextFrameRenderer.cs" Link="Rendering\TextFrameRenderer.cs" />
     <Compile Include="..\MigraDoc.Rendering\Rendering\TextFrameRenderInfo.cs" Link="Rendering\TextFrameRenderInfo.cs" />
     <Compile Include="..\MigraDoc.Rendering\Rendering\TopDownFormatter.cs" Link="Rendering\TopDownFormatter.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.Pkcs" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFrameworks>net8.0-windows;net9.0-windows;net10.0-windows;net462</TargetFrameworks>
+        <TargetFrameworks>net10.0-windows</TargetFrameworks>
         <RootNamespace>MigraDoc.GrammarByExample_WPF</RootNamespace>
         <EnableWindowsTargeting>true</EnableWindowsTargeting>
         <UseWPF>true</UseWPF>
@@ -90,6 +90,7 @@
     </ItemGroup>
 
     <ItemGroup>
+      <PackageReference Include="System.Security.Cryptography.Pkcs" />
       <PackageReference Include="Xunit.SkippableFact" />
     </ItemGroup>
 
